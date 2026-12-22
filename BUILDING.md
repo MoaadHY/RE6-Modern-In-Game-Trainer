@@ -2,11 +2,14 @@
 
 You need Windows, Visual Studio with the C++ x86 tools ("Desktop development with C++"), and CMake (included with Visual Studio). Everything else is in this repository.
 
+Open "Developer PowerShell for VS" from the Start menu, go to this folder, and run:
+
 ```
-powershell -ExecutionPolicy Bypass -File build.ps1 -Only full
+cmake -B build -A Win32
+cmake --build build --config Release
 ```
 
-The results are in `build\full\Release`:
+The results are in `build\Release`:
 - `RE6UltimateTrainer.asi`: the trainer
 - `RE6CharacterSwitch.asi`: the stand-alone character switch
 
