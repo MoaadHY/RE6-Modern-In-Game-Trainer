@@ -15,7 +15,4 @@ An `.asi` file is a normal 32-bit DLL that Ultimate ASI Loader loads into the ga
 ## Libraries
 [Dear ImGui](https://github.com/ocornut/imgui) by Omar Cornut (MIT) draws the menu. [MinHook](https://github.com/TsudaKageyu/minhook) by Tsuda Kageyu (BSD 2-Clause) hooks the game's functions. Both are in `vendor` with their licences.
 
-## Tests (optional)
-`bash tests/run.sh path/to/BH6.exe` needs Git Bash and your own copy of the game executable, which is not included.
-
 Fan-made. Not affiliated with or endorsed by Capcom.
