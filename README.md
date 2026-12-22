@@ -9,14 +9,14 @@ Back up your save file before editing Skill Points, as profile changes are saved
 Mid game Instant character switching.
 
 Player & Combat
-- Survival: God Mode / Infinite HP, Infinite Health Tablets and First Aid Sprays
+- Survival: God Mode / Infinite HP, Infinite Health Tablets
 - Stamina: Infinite Combat Gauge (unlimited melee, quick shots, slides, and dodges)
 - Combat: Infinite Ammo (No Reload), Infinite Grenades and Remote Bombs, One-Hit Kill
 - Movement: Adjustable Movement Speed multiplier and Aim Movement Speed multiplier
 
 Mercenaries & Progression (Offline Solo)
 - Stage: Freeze Stage Timer and Freeze Combo Timer
-- Rewards: Adjustable Score and Skill Points multipliers
+- Rewards: Adjustable Skill Points multipliers
 - Profile Editor: Live Skill Points editor (back up your save first)
 
 World & QoL
@@ -39,6 +39,8 @@ Ultimate-ASI-Loader.zip
 
 To uninstall: Delete RE6UltimateTrainer.asi (and its .ini / .log files) from the scripts folder.
 
+Link to open source code:
+https://github.com/MoaadHY/RE6-Modern-In-Game-Trainer
 
 **Requirements**
 - Resident Evil 6 (current Steam PC build)
